@@ -48,43 +48,7 @@ export default function Footer() {
             <h4 className="text-lg font-semibold text-white mb-4">Contact Us</h4>
             <div className="space-y-3">
               <div>
-                <p className="text-slate-400 text-sm">bhavyashah7409@gmail.com</p>
-              </div>
-              
-              <div className="flex space-x-3">
-                <motion.a
-                  href="https://github.com/BhavyaShah7409"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="bg-slate-800 hover:bg-slate-700 p-2.5 rounded-lg transition-colors"
-                  title="GitHub"
-                  whileHover={{ scale: 1.05 }}
-                  whileTap={{ scale: 0.95 }}
-                >
-                  <Github className="h-4 w-4 text-slate-300" />
-                </motion.a>
-                <motion.a
-                  href="https://www.linkedin.com/in/bhavya-shah-101a43248/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="bg-slate-800 hover:bg-slate-700 p-2.5 rounded-lg transition-colors"
-                  title="LinkedIn"
-                  whileHover={{ scale: 1.05 }}
-                  whileTap={{ scale: 0.95 }}
-                >
-                  <Linkedin className="h-4 w-4 text-slate-300" />
-                </motion.a>
-                <motion.a
-                  href="https://bhavyashah999.vercel.app"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="bg-slate-800 hover:bg-slate-700 p-2.5 rounded-lg transition-colors"
-                  title="Portfolio"
-                  whileHover={{ scale: 1.05 }}
-                  whileTap={{ scale: 0.95 }}
-                >
-                  <ExternalLink className="h-4 w-4 text-slate-300" />
-                </motion.a>
+                <p className="text-slate-400 text-sm">chiragsha7@gmail.com</p>
               </div>
             </div>
           </div>
@@ -105,3 +69,4 @@ export default function Footer() {
     </motion.footer>
   )
 }
+
